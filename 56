@@ -292,7 +292,6 @@ btnTabPage2.MouseButton1Click:Connect(function() switchPage(2) end)
 local ui = {}
 
 ui.btnFlyToggle = makeButton(page1Frame, UDim2.new(1, -16, 0, 26), UDim2.new(0, 8, 0, 2), Color3.fromRGB(130, 40, 40), "飛行: 關閉 (" .. keybinds.ToggleFly.Name .. ")", 13)
-請謹慎使用程式碼。
 ui.lblSpeed = makeLabel(page1Frame, UDim2.new(1, -16, 0, 22), UDim2.new(0, 8, 0, 31), defaultTheme.subBg, "飛行速度: " .. state.flySpeed .. " (按住" .. keybinds.FlyBoost.Name .. " 2x)", 12, nil, "sub")
 local function buildAdjustRow(parent, yPos, deltas, fontSize, onStep)
 local gap = 3
